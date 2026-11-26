@@ -1,2 +1,5 @@
 node_modules/
 .DS_Store
+
+# local verification/proof artifacts — never commit, never upload
+.proof/
