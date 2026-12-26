@@ -51,3 +51,7 @@ pi 自定义 sub agent 套件：**workhorse**（牛马狗，干活主力）+ **o
 ## 配置
 
 默认模型与思考强度直接在 agent frontmatter 中定义（workhorse: deepseek-v4-flash/high；oldfox: GLM-5.3/max；rubber-duck: Kimi K2.7 Code/max），可用 `/fun-agent-cfg` 随时调整。
+
+## 许可证
+
+本项目基于 [Apache 2.0-NC 许可证](./LICENSE) 发布（标识：LicenseRef-Apache-2.0-NC；NC 指 No Claude，不是 Non-Commercial）。该许可证为 source-available 许可，不是 OSI 认可的开源许可证。许可证文本取自 [try-works/apachenc](https://github.com/try-works/apachenc)，仅删去了其中可选的自动化代理提示段。Copyright 2025-2026 fan56。
